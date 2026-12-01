@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chifa Dragón Dorado | Arroz Chaufa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <h1>🥡 Chifa Dragón Dorado</h1>
+    <p>El mejor arroz chaufa de Trujillo</p>
+    <nav>
+      <a href="#menu">Carta</a>
+      <a href="#pedido">Hacer pedido</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="menu">
+      <h2>Nuestra carta</h2>
+      <div class="platos">
+        <article class="plato">
+          <h3>Chaufa de pollo</h3>
+          <p>Arroz salteado al wok con pollo, huevo y cebolla china.</p>
+          <span class="precio">S/ 15.00</span>
+        </article>
+        <article class="plato">
+          <h3>Chaufa de carne</h3>
+          <p>Arroz salteado con lomo fino, sillao y kion.</p>
+          <span class="precio">S/ 18.00</span>
+        </article>
+        <article class="plato">
+          <h3>Chaufa especial</h3>
+          <p>Pollo, chancho, camarones y tortilla de huevo.</p>
+          <span class="precio">S/ 22.00</span>
+        </article>
+        <article class="plato">
+          <h3>Chaufa de mariscos</h3>
+          <p>Camarones, calamar y pescado con toque de ají.</p>
+          <span class="precio">S/ 25.00</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="pedido">
+      <h2>Haz tu pedido</h2>
+      <form id="formPedido">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" placeholder="Ej. Juan Pérez" required>
+
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" placeholder="Ej. 987654321" required>
+
+        <label for="plato">Plato</label>
+        <select id="plato" required>
+          <option value="">-- Selecciona un plato --</option>
+          <option value="Chaufa de pollo">Chaufa de pollo - S/ 15.00</option>
+          <option value="Chaufa de carne">Chaufa de carne - S/ 18.00</option>
+          <option value="Chaufa especial">Chaufa especial - S/ 22.00</option>
+          <option value="Chaufa de mariscos">Chaufa de mariscos - S/ 25.00</option>
+        </select>
+
+        <label for="cantidad">Cantidad</label>
+        <input type="number" id="cantidad" min="1" max="10" value="1" required>
+
+        <button type="submit">Enviar pedido</button>
+      </form>
+      <p id="mensaje" class="mensaje"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Chifa Dragón Dorado - Trujillo, La Libertad</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# Archivos temporales y configuraciones locales (Sesión 12)
+temp/
+*.log
+.env.local
