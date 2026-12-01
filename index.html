@@ -20,6 +20,7 @@
   <main>
     <section id="menu">
       <h2>Nuestra carta</h2>
+      <input type="text" id="buscador" placeholder="Buscar plato...">
       <p class="descripcion">Preparamos nuestro chaufa al wok con ingredientes frescos todos los días.</p>
       <div class="platos">
         <article class="plato">
@@ -78,5 +79,12 @@
   </footer>
 
   <script src="app.js"></script>
+  const buscador = document.getElementById("buscador");
+    buscador.addEventListener("input", function () {
+      const texto = buscador.value.toLowerCase();
+      document.querySelectorAll(".plato").forEach(function (plato) {
+        plato.style.display = plato.textContent.toLowerCase().includes(texto) ? "block" : "none";
+      });
+    });
 </body>
 </html>
